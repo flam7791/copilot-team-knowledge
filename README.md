@@ -171,6 +171,13 @@ organisations that have Copilot Chat but not yet agents.
   ([community thread](https://techcommunity.microsoft.com/discussions/copilot-studio/copilot-studio--sharepoint-markdown--md-files-in-doc-libraries-supported-as-know/4517314)).
   Hence plain text by default; `publish_format: md` is one setting away once tested.
 
+## Checking the cards before an agent answers from them
+
+[knowledge-base-readiness](https://github.com/flam7791/knowledge-base-readiness) runs its
+readiness rules (owner, review date, status, self-contained, no personal data, duplicates) on a
+cards folder as it is: `kbready check --articles examples/harbour-data-team/cards`. With a
+service-desk ticket export it also shows which questions no card answers.
+
 ## Roadmap
 
 `.docx` bundles; a scheduled publish with Power Automate; per-audience publishing (several
