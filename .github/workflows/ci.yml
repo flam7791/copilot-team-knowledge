@@ -34,3 +34,15 @@ jobs:
               --model "${name/-/:}" --recordings "$dir" --offline
           done
       - run: pip install pip-audit && pip-audit .
+
+  standards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Engineering standards (ai-engineering-framework)
+        run: |
+          pip install "git+https://github.com/flam7791/ai-engineering-framework@v0.3.0"
+          aief check --strict .
