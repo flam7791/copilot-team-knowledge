@@ -4,16 +4,11 @@
 
 **Make Microsoft 365 Copilot answer from what your team has actually agreed.**
 
-Copilot can already search a team's SharePoint. The trouble is what it finds there: drafts next
-to final versions, last year's figure next to this year's, a proposal that reads like a
-decision. This repository is a reference architecture, with working tools, for a thin verified
-layer between a team's documents and Copilot:
+**The problem.** Copilot can already search a team's SharePoint. It finds drafts next to final versions, last year's figure next to this year's, and proposals that read like decisions.
 
-- the team keeps its knowledge as small **cards** in SharePoint, each with a source, an owner, a
-  verification date and a review date;
-- a validator and a publisher turn the verified cards into a handful of files;
-- a **Copilot agent**, or a saved **Copilot Chat prompt** where agents are not available, answers
-  from those files only, citing the card behind every statement.
+![What reaches Copilot: verified cards do, drafts, replaced decisions and restricted cards never do](docs/img/result.png)
+
+**The result.** The team keeps what it has agreed as small verified cards, and only those are published to the folder Copilot reads. Every answer names its card and the date it was checked.
 
 > Unofficial project, not affiliated with Microsoft. The example describes a fictional team.
 
